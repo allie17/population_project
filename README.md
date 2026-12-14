@@ -4,6 +4,12 @@ An interactive population pyramid for China. Compare constant age- and sex-speci
 
 **Open the explorer** by downloading the [repository ZIP](https://github.com/allie17/population_project/archive/refs/heads/main.zip), extracting it and opening `index.html`. It runs locally without a server, tracking or network requests. To serve it as a static website, publish the repository root with GitHub Pages. The site includes a data table and CSV export.
 
+## Comparing the UN reference
+
+Select **Population** and **Show only UN** for the original UN-based midyear pyramid. Check any other layer to overlay it. The dashed **UN default** outline follows the same age and sex counts as **Current rates**. The latter adds modeled smoking outcomes. Subtracting smoking deaths again would double count mortality already present in the [all-cause mortality assumptions](https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf#page=55). Population differences are visible in **Extra alive**.
+
+Each measure uses a fixed axis across years. The UN layer covers population only through 2100. Its CSV rows leave smoking and policy fields blank. The UN change compares the preceding year, while policy changes use the same year’s current-rates population.
+
 ## How to interpret the estimates
 
 The UN medium projection is the reference population. The model assigns fixed smoking prevalence to that population and changes only survival in the cessation scenarios. This is a conditional comparison. The UN does not assume the smoking rates specified here.
