@@ -1,4 +1,5 @@
 const sources=[
+['UN mortality methodology','https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf#page=55','WPP projects mortality by age and sex using life expectancy trends.'],
 ['UN DESA, WPP 2024','https://population.un.org/wpp/','China (156), medium variant, ages 0 through 100+.'],
 ['WPP data files','https://github.com/PPgp/wpp2024','Annual population, death rates and 2100 fertility. CC BY 3.0 IGO.'],
 ['PopulationPyramid.net','https://www.populationpyramid.net/china/2094/','2094 reference total of 698,893,770 and pyramid design.'],
@@ -13,6 +14,8 @@ const sources=[
 ['Model and tests','https://github.com/allie17/population_project','Single-age calculations, data extraction and consistency tests.']];
 const notes=[
 ['Reference population','Each midyear population is the mean of consecutive December stocks from UN WPP 2024. We use estimates through 2023 and the medium projection from 2024 to 2100. Expected counts retain fractions. Rounding can change totals by a few people.'],
+['UN default','The dashed line shows WPP population before any smoking calculations. These counts already reflect all-cause mortality, including the effects of smoking. The UN series ends in 2100 and does not supply smoking-specific counts.'],
+['Reading the scale','The population scale stays fixed at 72 million per side. Each other measure has its own fixed scale. The population change on the UN card compares consecutive years. The quitting cards compare policies with Current rates in the same year.'],
 ['Constant rates','We treat the UN series as the no-intervention reference. Its mortality already includes smoking. Holding smoking rates fixed is our assumption. UN mortality trends can reflect other smoking patterns.'],
 ['Smoking prevalence','We use Deng’s 2021 age and sex percentages as starting values, extending ages 19–30 to 15–18. Smoking below 15 is outside the model. The website also offers these unadjusted rates.'],
 ['National calibration','For the default, multiply each starting share by the 2024 population. Scale the six China CDC age totals together to match the combined sex targets. Alternately rescale smoker counts to these age and sex totals 30 times. Divide by cell population and freeze the shares.'],
